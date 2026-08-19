@@ -1,3 +1,8 @@
+Things to consider:
+Drop down menu for selection - keeps data consistent
+
+
+
 Name
 Emial
 phone nunmber
